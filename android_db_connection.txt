@@ -1,0 +1,5 @@
+Akses Database Menggunakan Web Service: Cara menghubungkan aplikasi Android dengan database MySQL melalui layanan web dengan implementasi 
+Volley : digunakan untuk membuat request dan menerima respon 
+dari web service dan untuk melakukan parsing dokumen JSON 
+yang diterima dari web service - Picasso : digunakan untuk mendownload gambar dari web server 
+dan menempatkannya ke dalam ImageView
